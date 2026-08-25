@@ -12,7 +12,8 @@ class GameExecutables(GameCalculations):
         self.position_multipliers = [
             [0 for _ in range(self.config.num_rows[reel])] for reel in range(self.config.num_reels)
         ]
-        def update_grid_mults(self):
+
+    def update_grid_mults(self):
         """All positions start with 1x. If there is a win in that position, the grid point
         is 'activated' and all subsequent wins on that position will double the grid value."""
         if self.win_data["totalWin"] > 0:
